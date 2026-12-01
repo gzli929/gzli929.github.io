@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Page Not Found</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved === "dark" || saved === "light" ? saved : (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <main style="display: flex; flex-direction: column; justify-content: center; align-items: flex-start;">
+      <p style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-muted); margin: 0 0 0.5rem;">404</p>
+      <h1 class="about-title" style="margin-bottom: 0.75rem;">Page not found</h1>
+      <p style="color: var(--text-secondary); margin: 0 0 1.5rem;">The page you're looking for doesn't exist or may have moved.</p>
+      <a class="social-link" href="/">&larr; Back to homepage</a>
+    </main>
+  </div>
+</body>
+</html>
