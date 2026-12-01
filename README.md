@@ -47,13 +47,18 @@ Open `config.js` and update:
    ```text
    posts/tiny-rag-agent.md
    ```
-2. Register the post at the top of the `posts` array in `config.js`:
+   Set the title and date in the post's own header; this is the only place they live:
+   ```markdown
+   ---
+   title: Building a Tiny Local RAG Agent
+   date: 2026-11-12
+   ---
+   ```
+2. Register the post in the `posts` array in `config.js` (the homepage sorts posts by date, newest first):
    ```js
    posts: [
      {
        slug: "tiny-rag-agent",               // Loads posts/tiny-rag-agent.md
-       title: "Building a Tiny Local RAG Agent",
-       date: "2026-11-12",
        summary: "Notes from wiring up hybrid retrieval and tool calling in 200 lines of Python.",
        tags: ["RAG", "Agents", "Python"],
        repo: "https://github.com/yourusername/tiny-rag-agent", // optional

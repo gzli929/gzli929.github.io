@@ -440,6 +440,7 @@
 
   window.MarkdownPipeline = {
     render: renderMarkdown,
+    parseFrontmatter: parseFrontmatter,
     escapeHtml: escapeHtml
   };
 })();

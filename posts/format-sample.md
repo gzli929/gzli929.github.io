@@ -1,9 +1,11 @@
 ---
-title: Format sample — looped vs. untied models on the cup game
+title: On Latent Reasoning: Looped and Recurrent Transformers
 date: 2026-12-01
 ---
 
 *This post only sets the blog's format: headings, a figure, side notes, margin comments, a table and math. The numbers are real (Cups runs on pretraining seeds 0–9); the writing is a placeholder.*
+
+## Reasoning in Latent Space
 
 A looped transformer reuses the same block of layers several times per token. We compare a looped model, **d7loop**, with an **untied twin**, **d10**, which has the same layout but separate weights in every layer.[^compute] Both carry a hidden state from one token to the next, so a model can keep track of something without writing it down.[^-why]
 

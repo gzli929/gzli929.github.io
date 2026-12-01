@@ -220,7 +220,57 @@
     return list;
   }
 
+  /* ------------------------------------------------------------------------
+     Post metadata: each post's title and date come from its own frontmatter.
+     The homepage fetches every post once, then lists them newest first.
+     (On file:// fetch is blocked, so the list falls back to config.js / the slug.)
+     ------------------------------------------------------------------------ */
+
+  var metaReady = isFileProtocol || !posts.length;
+
+  function postPath(post) {
+    return post.file || "posts/" + encodeURIComponent(post.slug) + ".md";
+  }
+
+  function applyFrontmatter(post, raw) {
+    var meta = window.MarkdownPipeline.parseFrontmatter(raw).meta;
+    if (meta.title) post.title = meta.title;
+    if (meta.date) post.date = meta.date;
+  }
+
+  function loadPostMeta() {
+    if (metaReady) return Promise.resolve();
+    return Promise.all(
+      posts.map(function (post) {
+        if (typeof post.content === "string") {
+          applyFrontmatter(post, post.content);
+          return null;
+        }
+        return fetch(postPath(post))
+          .then(function (res) {
+            return res.ok ? res.text() : "";
+          })
+          .then(function (raw) {
+            applyFrontmatter(post, raw);
+          })
+          .catch(function () {});
+      })
+    ).then(function () {
+      // Newest first; posts without a date keep their config.js order at the end
+      posts.forEach(function (p, i) {
+        p._order = i;
+      });
+      posts.sort(function (a, b) {
+        if (a.date && b.date && a.date !== b.date) return a.date < b.date ? 1 : -1;
+        if (Boolean(a.date) !== Boolean(b.date)) return a.date ? -1 : 1;
+        return a._order - b._order;
+      });
+      metaReady = true;
+    });
+  }
+
   function renderPostListItems() {
+    if (!metaReady) return "";
     var filtered =
       activeTag === "All"
         ? posts
@@ -465,8 +515,9 @@
     var cleanedMd = stripDuplicateLeadingH1(rawMarkdown, post.title);
     var rendered = window.MarkdownPipeline.render(cleanedMd);
 
-    var title = post.title || rendered.meta.title || post.slug;
-    var date = post.date || rendered.meta.date || "";
+    // The post's own frontmatter is the source of truth for its title and date
+    var title = rendered.meta.title || post.title || post.slug;
+    var date = rendered.meta.date || post.date || "";
     document.title = title + " — " + (config.name || "Blog");
 
     var metaParts = [];
@@ -738,6 +789,13 @@
   initTheme();
   initChrome();
   renderApp();
+  loadPostMeta().then(function () {
+    var container = document.getElementById("posts-container");
+    if (container) {
+      container.innerHTML = renderPostListItems();
+      bindPostLinks(container);
+    }
+  });
 
   window.addEventListener("popstate", renderApp);
   window.addEventListener("hashchange", function () {

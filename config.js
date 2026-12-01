@@ -38,21 +38,19 @@ window.SITE_CONFIG = {
    * To publish a post:
    * 1. Create a Markdown file in `posts/`, e.g. `posts/my-first-project.md`
    *    (see `posts/_template.md` for formatting examples).
-   * 2. Add an entry to the `posts` array below (newest first).
+   * 2. Add an entry to the `posts` array below.
+   * The title and date come from the `title:` and `date:` lines at the top of the
+   * post itself, and the homepage lists posts newest first by that date.
    */
   posts: [
     {
       slug: "format-sample",
-      title: "Format sample — looped vs. untied models on the cup game",
-      date: "2026-12-01",
       summary: "A short post that sets the blog's format: figures, side notes, margin comments, tables and math.",
       tags: ["Looped transformers", "Format"]
     },
     /*
     {
       slug: "my-first-project",                 // Loads posts/my-first-project.md
-      title: "My First AI Side Project",
-      date: "2026-11-12",                       // YYYY-MM-DD
       summary: "A short one-sentence overview shown on the homepage.",
       tags: ["LLM", "Python"],                  // Optional tags
       repo: "https://github.com/you/project",   // Optional GitHub repo link
