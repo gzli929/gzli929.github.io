@@ -551,6 +551,23 @@ html[data-theme="dark"] .icon-moon {
   margin: 0 0 1.2rem;
 }
 
+/* Justified body text (flush left and right margins); hyphenation keeps word gaps even. */
+.prose p,
+.prose li,
+.prose blockquote {
+  text-align: justify;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
+
+/* Side notes are too narrow to justify well */
+.prose .sidenote,
+.prose .marginnote {
+  text-align: left;
+  -webkit-hyphens: manual;
+  hyphens: manual;
+}
+
 .prose a {
   color: var(--accent);
   text-decoration: underline;

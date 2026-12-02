@@ -246,7 +246,7 @@
           applyFrontmatter(post, post.content);
           return null;
         }
-        return fetch(postPath(post))
+        return fetch(postPath(post), { cache: "no-cache" })
           .then(function (res) {
             return res.ok ? res.text() : "";
           })
@@ -653,7 +653,9 @@
       '<p style="color: var(--text-muted); font-size: 0.92rem;">Loading post&hellip;</p>';
     bindBackAndArticleEvents(root);
 
-    fetch(filePath)
+    // "no-cache" makes the browser ask the server whether the post changed, so an edited post
+    // shows up on a plain reload instead of a stale cached copy.
+    fetch(filePath, { cache: "no-cache" })
       .then(function (res) {
         if (!res.ok) throw new Error("HTTP " + res.status);
         return res.text();

@@ -98,11 +98,11 @@ Definitions can go anywhere in the post (the end is tidiest); indent continuatio
 
 - **Homepage & styling**: Open `index.html` directly in any browser.
 - **Draft / Markdown post preview without a local server**: Open `index.html#preview` in your browser and select or drag-and-drop any `.md` file from `posts/` (browsers block automatic `fetch()` over `file://`, whereas GitHub Pages loads `posts/*.md` automatically).
-- **Optional local HTTP server** (if you install Python or VS Code Live Server later):
+- **Local server (recommended)**: from this folder run
   ```powershell
-  python -m http.server 8000
+  python serve.py
   ```
-  Then visit `http://localhost:8000`.
+  Then visit `http://127.0.0.1:8000`. `serve.py` is `python -m http.server` plus a `Cache-Control: no-cache` header, so edits to posts, CSS and JS show up on a plain reload (the plain `http.server` lets the browser reuse old CSS/JS for hours).
 
 ---
 
