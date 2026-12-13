@@ -17,8 +17,6 @@
   --accent: #1d4ed8;
   --accent-hover: #1e40af;
   --accent-subtle: rgba(29, 78, 216, 0.08);
-  --tag-bg: #efefeb;
-  --tag-text: #404040;
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
 
   /* Syntax fallback tokens (when offline without highlight.js CDN) */
@@ -31,7 +29,7 @@
   /* Typography & layout */
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
-  --max-width: 680px;
+  --max-width: 42.5rem;
   --radius-sm: 6px;
   --radius-md: 10px;
 }
@@ -49,8 +47,6 @@ html[data-theme="dark"] {
   --accent: #60a5fa;
   --accent-hover: #93c5fd;
   --accent-subtle: rgba(96, 165, 250, 0.12);
-  --tag-bg: #202025;
-  --tag-text: #c4c4cc;
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
 
   --tok-comment: #8b949e;
@@ -66,7 +62,10 @@ html[data-theme="dark"] {
 }
 
 html {
-  font-size: 16px;
+  /* The whole layout is sized in rem, so this one value scales the page.
+     It grows with the window from 16px up to 24px. At 1.2vw it never
+     outgrows the 1180px side-note breakpoint (that needs <= 1.36vw). */
+  font-size: clamp(16px, 1.2vw, 24px);
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
 }
@@ -158,8 +157,8 @@ main {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 34px;
-  height: 34px;
+  width: 2.125rem;
+  height: 2.125rem;
   padding: 0;
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
@@ -176,8 +175,8 @@ main {
 }
 
 .theme-toggle svg {
-  width: 16px;
-  height: 16px;
+  width: 1rem;
+  height: 1rem;
 }
 
 html:not([data-theme="dark"]) .icon-sun {
@@ -205,8 +204,8 @@ html[data-theme="dark"] .icon-moon {
 }
 
 .avatar {
-  width: 56px;
-  height: 56px;
+  width: 3.5rem;
+  height: 3.5rem;
   border-radius: 50%;
   object-fit: cover;
   border: 1px solid var(--border);
@@ -287,8 +286,8 @@ html[data-theme="dark"] .icon-moon {
 }
 
 .social-link svg {
-  width: 14px;
-  height: 14px;
+  width: 0.875rem;
+  height: 0.875rem;
   flex-shrink: 0;
 }
 
@@ -315,36 +314,6 @@ html[data-theme="dark"] .icon-moon {
   font-weight: 600;
   letter-spacing: -0.015em;
   color: var(--text);
-}
-
-/* Tag filter bar (shown automatically when posts use 2+ tags) */
-.tag-filter {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-}
-
-.tag-btn {
-  font-family: var(--font-sans);
-  font-size: 0.78rem;
-  padding: 0.2rem 0.58rem;
-  border-radius: 999px;
-  border: 1px solid var(--border);
-  background: transparent;
-  color: var(--text-muted);
-  cursor: pointer;
-  transition: all 0.15s ease;
-}
-
-.tag-btn:hover {
-  color: var(--text);
-  border-color: var(--border-strong);
-}
-
-.tag-btn.active {
-  background: var(--text);
-  color: var(--bg);
-  border-color: var(--text);
 }
 
 /* Empty State */
@@ -427,16 +396,6 @@ html[data-theme="dark"] .icon-moon {
   margin-top: 0.6rem;
 }
 
-.tag-pill {
-  display: inline-block;
-  font-size: 0.73rem;
-  font-weight: 500;
-  padding: 0.12rem 0.5rem;
-  border-radius: 999px;
-  background-color: var(--tag-bg);
-  color: var(--tag-text);
-}
-
 .project-ext-link {
   display: inline-flex;
   align-items: center;
@@ -493,6 +452,19 @@ html[data-theme="dark"] .icon-moon {
   letter-spacing: -0.03em;
   line-height: 1.24;
   color: var(--text);
+}
+
+/* The post's TL;DR (its summary in config.js), under the title */
+.post-summary {
+  margin: 0.9rem 0 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.post-summary strong {
+  color: var(--text);
+  font-weight: 600;
 }
 
 .post-header-links {
@@ -739,7 +711,7 @@ html[data-theme="dark"] .prose .figure .fig-dark {
    ========================================================================== */
 
 :root {
-  --note-width: 232px;
+  --note-width: 14.5rem;
   --note-gap: 2.25rem;
 }
 

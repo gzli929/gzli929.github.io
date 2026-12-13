@@ -59,8 +59,7 @@ Open `config.js` and update:
    posts: [
      {
        slug: "tiny-rag-agent",               // Loads posts/tiny-rag-agent.md
-       summary: "Notes from wiring up hybrid retrieval and tool calling in 200 lines of Python.",
-       tags: ["RAG", "Agents", "Python"],
+       summary: "Notes from wiring up hybrid retrieval and tool calling in 200 lines of Python.", // TL;DR: homepage + under the post title
        repo: "https://github.com/yourusername/tiny-rag-agent", // optional
        demo: ""                                                // optional
      }
@@ -72,7 +71,7 @@ Open `config.js` and update:
 
 ## 2b. Figures and side notes
 
-**Figures.** Every post gets its own folder, `figures/<post-slug>/`, holding the figure files plus the data and script that made them (see `figures/format-sample/`). An image on its own line becomes a figure; the quoted title is the caption:
+**Figures.** Every post gets its own folder, `figures/<post-slug>/`, holding the figure files plus the data and script that made them (see `figures/looped-recurrent/`). An image on its own line becomes a figure; the quoted title is the caption:
 
 ```markdown
 ![Alt text for screen readers](figures/my-post/chart.svg "**Figure 1.** Caption text.")

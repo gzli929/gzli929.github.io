@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 224" width="690" height="224" role="img">
+<text x="0" y="24" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#ededef">S5-cups</text>
+<text x="0" y="39" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#a1a1aa">hint: the ball's cup now</text>
+<rect x="0.5" y="46.5" width="159" height="176" rx="6" fill="#18181b" stroke="#26262b"/>
+<text x="14" y="70" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ededef">34</tspan></text>
+<text x="14" y="89" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ededef">25</tspan><tspan fill="#60a5fa" font-weight="700">&gt;5</tspan></text>
+<text x="14" y="108" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ededef">23</tspan></text>
+<text x="14" y="127" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ededef">15</tspan><tspan fill="#60a5fa" font-weight="700">&gt;1</tspan></text>
+<text x="14" y="146" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ededef">35</tspan></text>
+<text x="14" y="165" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ededef" font-weight="700">=1</tspan></text>
+<text x="176" y="24" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#ededef">S5-gifts</text>
+<text x="176" y="39" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#a1a1aa">hint: the pair's new gifts</text>
+<rect x="176.5" y="46.5" width="336.6" height="176" rx="6" fill="#18181b" stroke="#26262b"/>
+<text x="190" y="70" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ededef">Ann and Cal trade.</tspan><tspan fill="#60a5fa" font-weight="700"> -&gt; Ann drum, Cal kite</tspan></text>
+<text x="190" y="89" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ededef">The holders of the kite and the bell trade.</tspan></text>
+<text x="190" y="108" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ededef">Ben trades with Tom.</tspan><tspan fill="#60a5fa" font-weight="700"> -&gt; Ben kite, Tom lamp</tspan></text>
+<text x="190" y="127" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ededef">The lamp and the drum swap owners.</tspan></text>
+<text x="190" y="146" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ededef" font-weight="700">= lamp</tspan></text>
+<text x="529.6" y="24" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#ededef">S5-code</text>
+<text x="529.6" y="39" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#a1a1aa">hint: the new value</text>
+<rect x="530.1" y="46.5" width="159" height="176" rx="6" fill="#18181b" stroke="#26262b"/>
+<text x="543.6" y="70" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ededef">x=4</tspan></text>
+<text x="543.6" y="89" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ededef">v=7</tspan></text>
+<text x="543.6" y="108" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ededef">v+=x</tspan><tspan fill="#60a5fa" font-weight="700">#1</tspan></text>
+<text x="543.6" y="127" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ededef">if v&lt;5:x-=3</tspan><tspan fill="#60a5fa" font-weight="700">#1</tspan></text>
+<text x="543.6" y="146" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ededef">y=2</tspan></text>
+<text x="543.6" y="165" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ededef">y-=v</tspan></text>
+<text x="543.6" y="184" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ededef">x+=8</tspan></text>
+<text x="543.6" y="203" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ededef" font-weight="700">=1</tspan></text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 252" width="690" height="252" role="img">
+<text x="0" y="24" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#171717">S5-cups</text>
+<text x="0" y="39" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#737373">start cup, then swaps</text>
+<rect x="0.5" y="46.5" width="159" height="176" rx="6" fill="#f4f4f1" stroke="#e5e5e0"/>
+<text x="14" y="70" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">ball 2</tspan></text>
+<text x="14" y="89" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">34</tspan></text>
+<text x="14" y="108" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">25</tspan></text>
+<text x="14" y="127" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">23</tspan></text>
+<text x="14" y="146" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">15</tspan></text>
+<text x="14" y="165" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">35</tspan></text>
+<text x="0" y="244" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#737373">Answer</text>
+<text x="52" y="244" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" font-weight="700" fill="#1d4ed8">=1</text>
+<text x="176" y="24" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#171717">S5-gifts</text>
+<text x="176" y="39" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#737373">who holds what, exchanges, question</text>
+<rect x="176.5" y="46.5" width="336.6" height="176" rx="6" fill="#f4f4f1" stroke="#e5e5e0"/>
+<text x="190" y="70" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">Ann has the kite, Ben the lamp,</tspan></text>
+<text x="190" y="89" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">Cal the drum, Dan the vase,</tspan></text>
+<text x="190" y="108" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">and Tom the bell.</tspan></text>
+<text x="190" y="127" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">Ann and Cal trade.</tspan></text>
+<text x="190" y="146" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">The holders of the kite and the bell trade.</tspan></text>
+<text x="190" y="165" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">Ben trades with Tom.</tspan></text>
+<text x="190" y="184" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">The lamp and the drum swap owners.</tspan></text>
+<text x="190" y="203" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">What does Ann have?</tspan></text>
+<text x="176" y="244" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#737373">Answer</text>
+<text x="228" y="244" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" font-weight="700" fill="#1d4ed8">= lamp</text>
+<text x="529.6" y="24" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#171717">S5-code</text>
+<text x="529.6" y="39" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#737373">a program, mod 10</text>
+<rect x="530.1" y="46.5" width="159" height="176" rx="6" fill="#f4f4f1" stroke="#e5e5e0"/>
+<text x="543.6" y="70" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">x=4</tspan></text>
+<text x="543.6" y="89" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">v=7</tspan></text>
+<text x="543.6" y="108" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">v+=x</tspan></text>
+<text x="543.6" y="127" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">if v&lt;5:x-=3</tspan></text>
+<text x="543.6" y="146" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">y=2</tspan></text>
+<text x="543.6" y="165" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">y-=v</tspan></text>
+<text x="543.6" y="184" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">x+=8</tspan></text>
+<text x="543.6" y="203" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#171717">print y</tspan></text>
+<text x="529.6" y="244" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#737373">Answer</text>
+<text x="581.6" y="244" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" font-weight="700" fill="#1d4ed8">=1</text>
+</svg>

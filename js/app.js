@@ -8,7 +8,6 @@
 
   var config = window.SITE_CONFIG || {};
   var posts = Array.isArray(config.posts) ? config.posts : [];
-  var activeTag = "All";
   var isFileProtocol = window.location.protocol === "file:";
 
   var ICONS = {
@@ -125,7 +124,7 @@
   function initChrome() {
     var brand = document.getElementById("site-brand");
     if (brand) {
-      brand.textContent = config.name || "Home";
+      brand.textContent = config.brand || config.name || "Home";
       brand.setAttribute("href", homeHref());
       brand.addEventListener("click", function (e) {
         if (getRoute().view !== "home") {
@@ -206,20 +205,6 @@
     );
   }
 
-  function getAllTags() {
-    var seen = {};
-    var list = [];
-    posts.forEach(function (post) {
-      (post.tags || []).forEach(function (t) {
-        if (t && !seen[t]) {
-          seen[t] = true;
-          list.push(t);
-        }
-      });
-    });
-    return list;
-  }
-
   /* ------------------------------------------------------------------------
      Post metadata: each post's title and date come from its own frontmatter.
      The homepage fetches every post once, then lists them newest first.
@@ -271,14 +256,7 @@
 
   function renderPostListItems() {
     if (!metaReady) return "";
-    var filtered =
-      activeTag === "All"
-        ? posts
-        : posts.filter(function (p) {
-            return Array.isArray(p.tags) && p.tags.indexOf(activeTag) !== -1;
-          });
-
-    if (!filtered.length) {
+    if (!posts.length) {
       return (
         '<div class="empty-posts"><p>' +
         esc(config.emptyPostsMessage || "No posts published yet.") +
@@ -288,15 +266,9 @@
 
     return (
       '<ul class="post-list">' +
-      filtered
+      posts
         .map(function (post) {
           var href = postHref(post.slug);
-          var tagsHtml = (post.tags || [])
-            .map(function (t) {
-              return '<span class="tag-pill">' + esc(t) + "</span>";
-            })
-            .join("");
-
           var extLinks = "";
           if (post.repo) {
             extLinks +=
@@ -310,8 +282,6 @@
               esc(post.demo) +
               '" target="_blank" rel="noopener noreferrer">Demo &#8599;</a>';
           }
-
-          var hasMetaRow = Boolean(tagsHtml || extLinks);
 
           return (
             '<li class="post-item">' +
@@ -334,8 +304,8 @@
             (post.summary
               ? '<p class="post-item-summary">' + esc(post.summary) + "</p>"
               : "") +
-            (hasMetaRow
-              ? '<div class="post-item-meta">' + tagsHtml + extLinks + "</div>"
+            (extLinks
+              ? '<div class="post-item-meta">' + extLinks + "</div>"
               : "") +
             "</li>"
           );
@@ -362,28 +332,6 @@
       })
       .join("");
 
-    var tags = getAllTags();
-    var tagFilterHtml =
-      tags.length >= 2
-        ? '<div class="tag-filter" role="tablist" aria-label="Filter posts by tag">' +
-          ["All"]
-            .concat(tags)
-            .map(function (t) {
-              var cls = t === activeTag ? "tag-btn active" : "tag-btn";
-              return (
-                '<button type="button" class="' +
-                cls +
-                '" data-tag="' +
-                esc(t) +
-                '">' +
-                esc(t) +
-                "</button>"
-              );
-            })
-            .join("") +
-          "</div>"
-        : "";
-
     root.innerHTML =
       '<section id="about" class="about-section">' +
       '<div class="about-header">' +
@@ -407,7 +355,6 @@
       '<h2 class="section-title">' +
       esc(config.postsHeading || "Posts") +
       "</h2>" +
-      tagFilterHtml +
       "</div>" +
       '<div id="posts-container">' +
       renderPostListItems() +
@@ -418,20 +365,6 @@
   }
 
   function bindHomeEvents(root) {
-    root.querySelectorAll(".tag-btn").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        activeTag = btn.getAttribute("data-tag") || "All";
-        root.querySelectorAll(".tag-btn").forEach(function (b) {
-          b.classList.toggle("active", b === btn);
-        });
-        var container = document.getElementById("posts-container");
-        if (container) {
-          container.innerHTML = renderPostListItems();
-          bindPostLinks(container);
-        }
-      });
-    });
-
     bindPostLinks(root);
   }
 
@@ -525,9 +458,6 @@
     if (rendered.readingTime) metaParts.push("<span>" + esc(rendered.readingTime) + "</span>");
 
     var headerBadges = "";
-    (post.tags || []).forEach(function (t) {
-      headerBadges += '<span class="tag-pill">' + esc(t) + "</span>";
-    });
     if (post.repo) {
       headerBadges +=
         '<a class="project-ext-link" href="' +
@@ -586,6 +516,9 @@
       '<h1 class="post-title">' +
       esc(title) +
       "</h1>" +
+      (post.summary
+        ? '<p class="post-summary"><strong>TL;DR:</strong> ' + esc(post.summary) + "</p>"
+        : "") +
       (headerBadges ? '<div class="post-header-links">' + headerBadges + "</div>" : "") +
       "</header>" +
       '<div class="prose">' +
@@ -636,7 +569,7 @@
     var post =
       index >= 0
         ? posts[index]
-        : { slug: slug, title: slug.replace(/-/g, " "), date: "", tags: [] };
+        : { slug: slug, title: slug.replace(/-/g, " "), date: "" };
 
     // If inline content was provided in config.js, render synchronously
     if (typeof post.content === "string") {
@@ -708,7 +641,7 @@
 
   function renderDraftPreviewer(root) {
     document.title = "Markdown Draft Preview — " + (config.name || "Blog");
-    var draftPost = { slug: "draft", title: "", date: "Draft Preview", tags: ["Preview"] };
+    var draftPost = { slug: "draft", title: "", date: "Draft Preview" };
 
     root.innerHTML =
       '<a class="back-link" id="back-to-home" href="' +
@@ -742,7 +675,7 @@
           slug: post.slug,
           title: post.title || parsed.meta.title || file.name.replace(/\.(md|markdown|txt)$/i, ""),
           date: post.date || parsed.meta.date || "",
-          tags: post.tags || []
+          summary: post.summary
         };
         var target = customTarget || root;
         target.innerHTML = buildPostArticleHtml(previewPost, mdText, index);

@@ -38,7 +38,7 @@ $$
 
 Put this post's figures in `figures/<post-slug>/`. An image on its own line becomes a figure with a caption:
 
-![Alt text](figures/format-sample/learned_by_seed.svg "**Figure 1.** Caption text.")
+![Alt text](figures/my-post/figure.svg "**Figure 1.** Caption text.")
 
 A numbered footnote sits in the margin beside its line.[^example] A margin comment has no number.[^-example]
 

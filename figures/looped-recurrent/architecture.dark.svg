@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 322" width="690" height="322" role="img">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ededef"/></marker>
+<marker id="ahm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#a1a1aa"/></marker>
+</defs>
+<text x="0.0" y="20.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start" fill="#ededef">Looped transformer</text>
+<text x="0.0" y="35.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="start" fill="#a1a1aa">the core layers i to j run several times</text>
+<text x="0.0" y="48.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="start" fill="#a1a1aa">per token, reusing the same weights</text>
+<text x="112.0" y="70.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#a1a1aa">output</text>
+<path d="M112 92 L112 76" fill="none" stroke="#ededef" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="53.0" y="141" width="118" height="88" rx="7" fill="#60a5fa" fill-opacity="0.10" stroke="#60a5fa" stroke-opacity="0.7"/>
+<rect x="60.5" y="92.5" width="103.0" height="25.0" rx="5" fill="#18181b" stroke="#3f3f46"/>
+<text x="112.0" y="109.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ededef">layer L</text>
+<rect x="60.5" y="148.5" width="103.0" height="25.0" rx="5" fill="#18181b" stroke="#3f3f46"/>
+<text x="112.0" y="165.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ededef">layer j</text>
+<rect x="60.5" y="196.5" width="103.0" height="25.0" rx="5" fill="#18181b" stroke="#3f3f46"/>
+<text x="112.0" y="213.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ededef">layer i</text>
+<rect x="60.5" y="252.5" width="103.0" height="25.0" rx="5" fill="#18181b" stroke="#3f3f46"/>
+<text x="112.0" y="269.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ededef">layer 1</text>
+<text x="112.0" y="134.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#a1a1aa">⋮</text>
+<text x="112.0" y="238.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#a1a1aa">⋮</text>
+<path d="M112 196 L112 176" fill="none" stroke="#a1a1aa" stroke-width="1" marker-end="url(#ahm)"/>
+<path d="M112 312 L112 280" fill="none" stroke="#ededef" stroke-width="1.4" marker-end="url(#ah)"/>
+<text x="120.0" y="308.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="start" fill="#a1a1aa">token</text>
+<path d="M171.0 161 C205.0 161, 205.0 209, 173.0 209" fill="none" stroke="#ededef" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="203.0" y="189.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#ededef">× r</text>
+<path d="M47.0 94 L43.0 94 L43.0 137 L47.0 137" fill="none" stroke="#a1a1aa" stroke-width="1"/>
+<text x="39.0" y="119.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end" fill="#a1a1aa">coda</text>
+<path d="M47.0 143 L43.0 143 L43.0 227 L47.0 227" fill="none" stroke="#a1a1aa" stroke-width="1"/>
+<text x="39.0" y="188.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" text-anchor="end" fill="#60a5fa">core</text>
+<path d="M47.0 233 L43.0 233 L43.0 276 L47.0 276" fill="none" stroke="#a1a1aa" stroke-width="1"/>
+<text x="39.0" y="258.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end" fill="#a1a1aa">prelude</text>
+<text x="262.0" y="20.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start" fill="#ededef">Recurrent transformer</text>
+<text x="262.0" y="35.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="start" fill="#a1a1aa">a middle layer's hidden state at one token is fed into</text>
+<text x="262.0" y="48.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="start" fill="#a1a1aa">an earlier layer at the next token (as in T²MLR and our models)</text>
+<text x="332.0" y="70.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#a1a1aa">output</text>
+<path d="M332 92 L332 76" fill="none" stroke="#ededef" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="280.5" y="92.5" width="103.0" height="25.0" rx="5" fill="#18181b" stroke="#3f3f46"/>
+<text x="332.0" y="109.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ededef">layer L</text>
+<text x="332.0" y="134.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#a1a1aa">⋮</text>
+<rect x="280.5" y="148.5" width="103.0" height="25.0" rx="5" fill="#18181b" stroke="#3f3f46"/>
+<text x="332.0" y="165.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ededef">layer j</text>
+<rect x="280.5" y="196.5" width="103.0" height="25.0" rx="5" fill="#18181b" stroke="#3f3f46"/>
+<text x="332.0" y="213.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ededef">layer i</text>
+<text x="332.0" y="238.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#a1a1aa">⋮</text>
+<rect x="280.5" y="252.5" width="103.0" height="25.0" rx="5" fill="#18181b" stroke="#3f3f46"/>
+<text x="332.0" y="269.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ededef">layer 1</text>
+<path d="M332 312 L332 280" fill="none" stroke="#ededef" stroke-width="1.4" marker-end="url(#ah)"/>
+<path d="M332 196 L332 176" fill="none" stroke="#a1a1aa" stroke-width="1" marker-end="url(#ahm)"/>
+<text x="340.0" y="308.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="start" fill="#a1a1aa">token t−1</text>
+<text x="482.0" y="70.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#a1a1aa">output</text>
+<path d="M482 92 L482 76" fill="none" stroke="#ededef" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="430.5" y="92.5" width="103.0" height="25.0" rx="5" fill="#18181b" stroke="#3f3f46"/>
+<text x="482.0" y="109.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ededef">layer L</text>
+<text x="482.0" y="134.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#a1a1aa">⋮</text>
+<rect x="430.5" y="148.5" width="103.0" height="25.0" rx="5" fill="#18181b" stroke="#3f3f46"/>
+<text x="482.0" y="165.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ededef">layer j</text>
+<rect x="430.5" y="196.5" width="103.0" height="25.0" rx="5" fill="#18181b" stroke="#3f3f46"/>
+<text x="482.0" y="213.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ededef">layer i</text>
+<text x="482.0" y="238.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#a1a1aa">⋮</text>
+<rect x="430.5" y="252.5" width="103.0" height="25.0" rx="5" fill="#18181b" stroke="#3f3f46"/>
+<text x="482.0" y="269.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ededef">layer 1</text>
+<path d="M482 312 L482 280" fill="none" stroke="#ededef" stroke-width="1.4" marker-end="url(#ah)"/>
+<path d="M482 196 L482 176" fill="none" stroke="#a1a1aa" stroke-width="1" marker-end="url(#ahm)"/>
+<text x="490.0" y="308.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="start" fill="#a1a1aa">token t</text>
+<text x="632.0" y="70.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#a1a1aa">output</text>
+<path d="M632 92 L632 76" fill="none" stroke="#ededef" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="580.5" y="92.5" width="103.0" height="25.0" rx="5" fill="#18181b" stroke="#3f3f46"/>
+<text x="632.0" y="109.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ededef">layer L</text>
+<text x="632.0" y="134.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#a1a1aa">⋮</text>
+<rect x="580.5" y="148.5" width="103.0" height="25.0" rx="5" fill="#18181b" stroke="#3f3f46"/>
+<text x="632.0" y="165.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ededef">layer j</text>
+<rect x="580.5" y="196.5" width="103.0" height="25.0" rx="5" fill="#18181b" stroke="#3f3f46"/>
+<text x="632.0" y="213.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ededef">layer i</text>
+<text x="632.0" y="238.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#a1a1aa">⋮</text>
+<rect x="580.5" y="252.5" width="103.0" height="25.0" rx="5" fill="#18181b" stroke="#3f3f46"/>
+<text x="632.0" y="269.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ededef">layer 1</text>
+<path d="M632 312 L632 280" fill="none" stroke="#ededef" stroke-width="1.4" marker-end="url(#ah)"/>
+<path d="M632 196 L632 176" fill="none" stroke="#a1a1aa" stroke-width="1" marker-end="url(#ahm)"/>
+<text x="640.0" y="308.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="start" fill="#a1a1aa">token t+1</text>
+<path d="M384.0 161.0 C410.0 161.0, 402.0 209.0, 428.0 209.0" fill="none" stroke="#ededef" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M534.0 161.0 C560.0 161.0, 552.0 209.0, 578.0 209.0" fill="none" stroke="#ededef" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="407.0" y="145.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" font-style="italic" text-anchor="middle" fill="#ededef">state</text>
+</svg>
