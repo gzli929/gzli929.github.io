@@ -1,15 +1,15 @@
 ---
 title: On Latent Reasoning: Combining Looped and Recurrent Transformers
-date: 2026-12-01
+date: 2026-12-13
 ---
 
-*AI Disclosure: *
+AI Disclosure: 
 
 ## 1. Reasoning in Latent Space
 
 There has been recent interest in improving the reasoning efficiency of LLMs by thinking in latent space instead of chain-of-thought. This blog studies the combination of two classes of architectures, looped transformers and recurrent transformers, which were introduced for improved latent reasoning. In looped transformers, a subset of the layers are applied multiple times to increase the effective depth of the transformer without increasing the number of parameters. In recurrent transformers, a subset of the hidden layer activations for generating token $t$ are passed forward as input for generating token $t+1$. See the figure below for an illustration. 
 
-![](figures/looped-recurrent/architecture.svg "**Figure 1.** Left: a looped transformer runs its core layers (layers $i$ to $j$) several times per token, reusing the same weights; the prelude layers before the core and the coda layers after it run once. Right: a recurrent transformer feeds a middle layer's hidden state at token $t$ into an earlier layer at token $t+1$, as in T²MLR and our models. Full-Bandwidth Transformers and Recycler instead feed the last layer's state into the first layer.")
+![](figures/looped-recurrent/architecture.svg "**Figure 1.** Left: a looped transformer runs its core layers (layers $i$ to $j$) several times per token, reusing the same weights; the layers before and after the core run once. Right: a recurrent transformer feeds a later layer's hidden state at token $t$ into an earlier layer at token $t+1$, as in T²MLR.")
 
 In a recent [blogpost](https://waxhn.com/posts/fbt-chain/), it was shown that recurrent transformers are able to solve a basic reasoning task without using any chain-of-thought. The task is simple: you have five cups, one cup has a ball in it, and you want to keep track of which cup contains the ball after a sequence of $n$ swaps. There are some [hardness results](https://arxiv.org/abs/2404.08819) showing that this task can't be computed in one forward pass using a low-depth transformer, which suggests that the recurrent transformer learned to use the recurrent hidden state for reasoning. Specifically, their experiments used the [Full-Bandwidth Transformer](https://arxiv.org/abs/2608.08888) architecture, where the final hidden state is passed as input to the first transformer layer.
 
