@@ -8,16 +8,14 @@ window.SITE_CONFIG = {
   // Basic site identity
   name: "George Li",
   brand: "gzli929",   // shown at the top left of every page (falls back to name)
-  tagline: "Notes on latent reasoning in language models.",
   siteTitle: "George Li — Research Notes",
-  description: "George Li's research notes on latent reasoning, looped transformers and recurrent transformers.",
 
   // Optional avatar image path (e.g., "assets/avatar.jpg"). Leave "" to hide.
   avatar: "",
 
   // About Me section (each string renders as a paragraph; inline HTML links are supported)
   about: [
-    "Hi, I'm <strong>George Li</strong>. I write here about my research on latent reasoning: how language models can reason in their hidden states instead of writing out a chain of thought."
+    "I'm a researcher interested in data efficiency in LLM training, reasoning in latent space, and multi-agent systems for algorithmic discovery. In a <a href='https://sites.google.com/view/gzli929/home'>previous life</a>, I worked on theoretical computer science at Carnegie Mellon University; during that time, I improved the Bellman-Ford algorithm to run in almost-linear time."
   ],
 
   // Social / contact links (leave any field "" to hide it automatically)
@@ -45,7 +43,7 @@ window.SITE_CONFIG = {
   posts: [
     {
       slug: "looped-recurrent",
-      summary: "Looped transformers learn to use a recurrent hidden state faster and more consistently than compute-matched plain transformers, on three state-tracking tasks solved without chain-of-thought."
+      summary: "Looped transformers learn to use a recurrent hidden state faster than compute-matched plain transformers on three state-tracking tasks solved without chain-of-thought."
     },
     /*
     {

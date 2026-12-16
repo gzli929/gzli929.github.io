@@ -220,13 +220,6 @@ html[data-theme="dark"] .icon-moon {
   line-height: 1.25;
 }
 
-.about-tagline {
-  margin: 0.25rem 0 0;
-  font-size: 0.96rem;
-  color: var(--text-muted);
-  line-height: 1.45;
-}
-
 .about-bio {
   color: var(--text-secondary);
   font-size: 0.98rem;

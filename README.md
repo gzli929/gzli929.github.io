@@ -34,7 +34,7 @@ A zero-build, minimalist personal site and Markdown blog designed for GitHub Pag
 
 Open `config.js` and update:
 
-- `name`, `tagline`, `siteTitle`, and `description`
+- `name` and `siteTitle`
 - `about` (array of paragraphs for your **About Me** section)
 - `links` (`github`, `twitter`, `linkedin`, `email` — leave any field `""` to hide it)
 - Optional `avatar` (e.g., `"assets/avatar.jpg"`)

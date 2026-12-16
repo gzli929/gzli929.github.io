@@ -144,11 +144,6 @@
       footerYear.textContent = String(new Date().getFullYear());
     }
 
-    var metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc && config.description) {
-      metaDesc.setAttribute("content", config.description);
-    }
-
     // Smooth navigation back from post view when clicking header nav links
     document.querySelectorAll("[data-home-target]").forEach(function (link) {
       link.addEventListener("click", function (e) {
@@ -340,9 +335,6 @@
       '<h1 class="about-title">' +
       esc(config.name || "Your Name") +
       "</h1>" +
-      (config.tagline
-        ? '<p class="about-tagline">' + esc(config.tagline) + "</p>"
-        : "") +
       "</div>" +
       "</div>" +
       '<div class="about-bio">' +
