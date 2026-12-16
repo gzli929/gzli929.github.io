@@ -1,6 +1,6 @@
 ---
 title: On Latent Reasoning: Combining Looped and Recurrent Transformers
-date: 2026-12-13
+date: 2026-12-16
 ---
 
 **Acknowledgements**: We thank [Ying Feng](https://yinggggfeng.github.io/) for providing feedback on an early draft and [BlueDot Impact](https://bluedot.org/) for a grant supporting the compute in this work. LLMs were used for discussion, implementing experiments, and generating figures; all writing in this blog is typed using my fingers.
